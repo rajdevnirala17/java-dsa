@@ -41,7 +41,7 @@
 - Use `long` for reversed numbers to avoid overflow
 - **Tomorrow:** Arrays basics, then Fibonacci or GCD
 
-## Day 5 - 02-12-2026 (resumed after a 3-day break)
+## Day 5 - 03-12-2026 (resumed after a 3-day break)
 **Topics:** Prime check (both versions), arrays, array input and output, sum and average
 **Problems solved:** Prime check (O(n) and O(sqrt(n))), Read and print array, Sum and average of array
 **What I learned:**
