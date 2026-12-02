@@ -40,3 +40,14 @@
 - The loop destroys `n`, so save a copy (`original`) before comparing for a palindrome
 - Use `long` for reversed numbers to avoid overflow
 - **Tomorrow:** Arrays basics, then Fibonacci or GCD
+
+## Day 5 - [today's date] (resumed after a 3-day break)
+**Topics:** Prime check (both versions), arrays, array input and output, sum and average
+**Problems solved:** Prime check (O(n) and O(sqrt(n))), Read and print array, Sum and average of array
+**What I learned:**
+- Looping to `i <= num` marks every number as not prime, because `num % num == 0`; the loop must stop before `num`
+- Testing divisors only while `i * i <= num` cuts the work from O(n) to O(sqrt(n))
+- Array indexes run from 0 to `length - 1`; going past that throws `ArrayIndexOutOfBoundsException`
+- Guard the array size first, because a negative size crashes the program
+- `sum / n` with two ints drops the decimal part; cast with `(double) sum / n`
+- **Tomorrow:** Largest and smallest in an array, count even/odd, linear search

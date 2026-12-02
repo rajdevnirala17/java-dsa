@@ -6,3 +6,4 @@ daily DSA practice commits
 | 2 | Loops, overflow, number problems | 4 |
 | 3 | Factorial, overflow handling | 1 |
 | 4 | Digit problems, palindrome| 2 |
+| 5 | Prime check, arrays (input, sum, average) | 3 |

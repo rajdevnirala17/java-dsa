@@ -8,7 +8,7 @@ public class ReadAndPrintArray {
         int n = sc.nextInt();
 
         if (n <= 0) {
-            System.out.println("Size must be atleast 1");
+            System.out.println("Size must be at least 1");
         } else {
             int[] arr = new int[n];
             for (int i = 0; i < n; i++) // arr.length also valid
