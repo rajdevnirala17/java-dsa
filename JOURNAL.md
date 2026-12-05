@@ -51,3 +51,16 @@
 - Guard the array size first, because a negative size crashes the program
 - `sum / n` with two ints drops the decimal part; cast with `(double) sum / n`
 - **Tomorrow:** Largest and smallest in an array, count even/odd, linear search
+
+## Day 6 - 05-12-26
+**DSA (Java):** Sum and average (rewritten from memory), largest and smallest, count even and odd, linear search
+**AI/ML:** Pandas diagnostic: loaded the Titanic CSV and inspected it (head, shape, info, describe)
+**What I learned:**
+- Create arrays with `new int[n]`, and wrap `(i + 1)` in parentheses when joining it into text
+- Start `max` and `min` from `arr[0]`, not `0`, so all-negative arrays work
+- `else if` is safe for min/max because `min` is never above `max`
+- Linear search: `index = -1` until found, then `break`. Check `-1` to print "not found"
+- Pandas: load with `pd.read_csv`; `shape` is an attribute (no parentheses); methods like `describe()` need parentheses
+- In a plain `.py` script, results need `print()` and charts need `plt.show()`
+- Kept a `gaps.md` file of things I forgot, so I can revise them
+- **Tomorrow:** Count missing values per column (task 3), then fill them (task 4); DSA: reverse an array and count frequency

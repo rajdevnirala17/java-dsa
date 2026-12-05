@@ -7,3 +7,4 @@ daily DSA practice commits
 | 3 | Factorial, overflow handling | 1 |
 | 4 | Digit problems, palindrome| 2 |
 | 5 | Prime check, arrays (input, sum, average) | 3 |
+| 6 | Arrays: sum/average, min/max, even/odd count, linear search | 4 |
