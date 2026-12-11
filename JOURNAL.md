@@ -64,3 +64,6 @@
 - In a plain `.py` script, results need `print()` and charts need `plt.show()`
 - Kept a `gaps.md` file of things I forgot, so I can revise them
 - **Tomorrow:** Count missing values per column (task 3), then fill them (task 4); DSA: reverse an array and count frequency
+
+## Day 7 - 12-11-2026
+**DSA:** Reverse an array (print backwards, and in place with two pointers and a temp variable). Learned: a variable only exists inside its `{ }` block, and the swap needs a third variable.

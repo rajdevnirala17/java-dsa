@@ -8,3 +8,4 @@ daily DSA practice commits
 | 4 | Digit problems, palindrome| 2 |
 | 5 | Prime check, arrays (input, sum, average) | 3 |
 | 6 | Arrays: sum/average, min/max, even/odd count, linear search | 4 |
+| 7 | Arrays: reverse (print backwards and in place) | 1 |
